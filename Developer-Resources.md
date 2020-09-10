@@ -1,0 +1,1 @@
+Here you'll find some (hopefully) useful resources for NB2 development
